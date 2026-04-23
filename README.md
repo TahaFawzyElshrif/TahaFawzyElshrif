@@ -48,10 +48,11 @@ I design and implement end-to-end AI systems, from data processing to deployment
 | Project | Description | Links |
 |---------|-------------|-------|
 | **Traffic Manager** | Smart traffic signals using RL, CV, and IoT for emergency alerts. | [GitHub](https://github.com/TahaFawzyElshrif/Traffic-Manager) |
+| **CodeBuddy** | Developed a full-stack web platform featuring an AI-powered learning assistant for developers | [Frontend GitHub](https://github.com/TahaFawzyElshrif/CodeBuddy) |
+| **AidMate** | Cross-platform first aid app using health data and LLMs. | [GitHub](https://github.com/TahaFawzyElshrif/AidMate) |
 | **Pandas Background** | Android app for image background removal/replacement with ToF effects. | [GitHub](https://github.com/TahaFawzyElshrif/Pandas_Background) |
 | **Mango Explorer** | Android file explorer with compression features. | [GitHub](https://github.com/TahaFawzyElshrif/MangoExplorer) |
 | **SVM-Hinge Python Package** | Python pip package implementing SVM with hinge loss and subgradient descent. | [GitHub](https://github.com/TahaFawzyElshrif/SVM_hinge) |
-| **AidMate** | Cross-platform first aid app using health data and LLMs. | [GitHub](https://github.com/TahaFawzyElshrif/AidMate) |
 | **XO Game** | AI-powered Android Tic-Tac-Toe with alphabeta pruning. | [GitHub](https://github.com/TahaFawzyElshrif/HappyXO) |
 | **Happy Function** | Windows CLI app for symbolic differentiation in Dart. | [GitHub](https://github.com/TahaFawzyElshrif/Happy-Function) |
 | **Xiaomi Social Analysis** | Real-time social media complaint analysis using Kafka, Python, GPT. |
