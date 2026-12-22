@@ -48,7 +48,7 @@ I design and implement end-to-end AI systems, from data processing to deployment
 | Project | Description | Links |
 |---------|-------------|-------|
 | **Traffic Manager** | Smart traffic signals using RL, CV, and IoT for emergency alerts. | [GitHub](https://github.com/TahaFawzyElshrif/Traffic-Manager) |
-| **CodeBuddy** | Developed a full-stack web platform featuring an AI-powered learning assistant for developers | [Frontend GitHub](https://github.com/TahaFawzyElshrif/CodeBuddy) |
+| **Rafeeqod** | Developed a full-stack web platform featuring an AI-powered learning assistant for developers | [Frontend GitHub](https://tahafawzyelshrif.github.io/Rafeeqod/) |
 | **AidMate** | Cross-platform first aid app using health data and LLMs. | [GitHub](https://github.com/TahaFawzyElshrif/AidMate) |
 | **Pandas Background** | Android app for image background removal/replacement with ToF effects. | [GitHub](https://github.com/TahaFawzyElshrif/Pandas_Background) |
 | **Mango Explorer** | Android file explorer with compression features. | [GitHub](https://github.com/TahaFawzyElshrif/MangoExplorer) |
